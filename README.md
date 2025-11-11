@@ -1,16 +1,38 @@
-# your_gate
+# Amazon Clone
 
-A new Flutter project.
+A Flutter-based Amazon clone application with Firebase integration.
+
+## Features
+
+- **Firebase Integration**:
+  - Google Sign-In
+  - Email & Password Authentication
+- **Product Management**:
+  - Product Listing
+  - Product Searching
+  - Product Categories
+- **User Features**:
+  - Cart Management (for every single user)
+  - Basic Profile Management
+  - Login & Logout functionality
+
+### Short Vedio Link and andriod apk build
+https://drive.google.com/drive/folders/1heECHd8MOHGpK9l3GxF3E_Ti6c2vk5VF
+
 
 ## Getting Started
 
-This project is a starting point for a Flutter application.
+### Prerequisites
 
-A few resources to get you started if this is your first Flutter project:
+- Flutter SDK (>= 3.0)
+- Android Studio / Xcode
+- Firebase project setup
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+### Installation
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+1. Clone the repository:
+
+```bash
+git clone https://github.com/PrashantSengar0523/amazon_clone_quantam_it.git
+cd amazon_clone_quantam_it
+
